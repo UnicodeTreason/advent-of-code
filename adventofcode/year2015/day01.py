@@ -1,4 +1,3 @@
-#!.venv_adventofcode/bin/python
 from pathlib import Path
 
 
@@ -62,7 +61,7 @@ def part_two(input_data: str) -> int:
 
 if __name__ == "__main__":
     # Read input from disk cache
-    path_inputs = Path(__file__).parent / 'inputs' / f'{Path(__file__).stem}_input.txt'
+    path_inputs = Path(__file__).parent / '.cache' / f'{Path(__file__).stem}_input.txt'
 
     # Parse input into usable format
     with path_inputs.open('r') as f:

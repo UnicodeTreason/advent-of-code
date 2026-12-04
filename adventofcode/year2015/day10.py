@@ -75,7 +75,7 @@ def part_two(input_data: str, iteration_count: int = 50) -> int:
 
 if __name__ == "__main__":
     # Read input from disk cache
-    path_inputs = Path(__file__).parent / 'inputs' / f'{Path(__file__).stem}_input.txt'
+    path_inputs = Path(__file__).parent / '.cache' / f'{Path(__file__).stem}_input.txt'
 
     # Parse input into usable format
     with path_inputs.open('r') as f:
