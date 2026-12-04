@@ -1,0 +1,9 @@
+# Dev
+flake8==7.5.0
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.4
+
+# Solutions
+# 2015/09
+networkx==3.7

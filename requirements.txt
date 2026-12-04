@@ -1,0 +1,3 @@
+# Solutions
+# 2015/09
+networkx==3.7
