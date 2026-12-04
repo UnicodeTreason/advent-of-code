@@ -4,7 +4,6 @@ A place to store my solutions to Advent of Code problems.
 
 ## Solution Requirements
 
-- Automatically cache puzzle inputs at an API safe rate
 - Automatically test solutions using defined test cases
 - Output solution using cached puzzle input
 
