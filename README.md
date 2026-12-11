@@ -36,7 +36,7 @@ python3 -m adventofcode
 Run specific day
 
 ```shell
-python3 ./adventofcode/year2015/day01.py
+python3 -m adventofcode.year2015.day01
 ```
 
 ### Testing
